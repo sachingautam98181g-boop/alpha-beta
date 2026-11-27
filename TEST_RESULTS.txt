@@ -1,0 +1,3 @@
+Compilation with g++ -std=c++17 -Wall -Wextra: PASS
+Menu smoke test: PASS
+Test: added station North with readings 20, 25, 15 (risk 60 / LOW), displayed station, ran OOP demo, saved binary log, read binary records, and exited.
